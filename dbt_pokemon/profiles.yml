@@ -1,0 +1,13 @@
+dbt_pokemon:
+  target: dev
+  outputs:
+    dev:
+      type: clickhouse
+      driver: http
+      host: "{{ env_var('DBT_HOST', '127.0.0.1') }}"
+      port: 8123
+      schema: pokemon_tcg
+      user: default
+      password: password123
+      connect_timeout: 10
+      verify: False

@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: dwh_tcgplayer_daily_prices
+    description: "Daily Price Aggregates (OHLC) for Pokemon Cards"
+    columns:
+      - name: card_id
+        description: "Unique Card ID"
+        tests:
+          - not_null
+      - name: trade_date
+        description: "Date of Trade"
+        tests:
+          - not_null
+      - name: avg_price
+        description: "Average daily price in dollars"
+        tests:
+          - not_null

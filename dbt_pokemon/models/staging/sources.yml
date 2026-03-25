@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: pokemon_raw
+    schema: pokemon_tcg 
+    tables:
+      - name: raw_prices_s3
+        description: "Raw Fact table reading Parquet from MinIO"
+      - name: dim_pokemon_cards
+        description: "Dimension table for cards"

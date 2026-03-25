@@ -1,0 +1,23 @@
+[project]
+name = "pokemon-lakehouse"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "clickhouse-connect>=0.14.1",
+    "confluent-kafka>=2.13.2",
+    "dbt-clickhouse>=1.10.0",
+    "dlt>=1.24.0",
+    "httpx>=0.28.1",
+    "minio>=7.2.20",
+    "pyarrow>=23.0.1",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.13.1",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.1",
+    "ruff>=0.15.7",
+]
